@@ -1,0 +1,10 @@
+.services-list {
+  padding: 20px;
+  background-size: cover;
+  background-position: center;
+  direction: rtl;
+  text-align: right;
+  overflow: right;
+  overflow: left;
+}
+
